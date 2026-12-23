@@ -1,0 +1,8 @@
+name: location_fallback_kit
+version: 0.1.0
+description: Bound location waits and validate cached positions for freshness and accuracy before using a fallback.
+repository: https://github.com/kalai7788/location_fallback_kit
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.0
